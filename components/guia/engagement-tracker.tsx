@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react"
 import { track } from "@/lib/analytics"
+import { GUIA_PRODUCT } from "@/lib/guia"
 
 export function GuiaEngagementTracker() {
   const firedDepths = useRef(new Set<number>())
@@ -25,9 +26,9 @@ export function GuiaEngagementTracker() {
           // 75%+ scroll = alta intenção → AddToCart como proxy
           if (milestone === 75) {
             track("add_to_cart", {
-              content_name: "Guia Hérnia de Disco",
+              content_name: GUIA_PRODUCT.name,
               content_type: "product",
-              value: 19.9,
+              value: GUIA_PRODUCT.value,
               currency: "BRL",
             })
           }
@@ -40,11 +41,11 @@ export function GuiaEngagementTracker() {
     // ── 2. SEÇÕES VISUALIZADAS (IntersectionObserver) ─────────────────
     const sectionMap: Record<string, string> = {
       "section-testimonials": "Depoimentos",
-      "section-checklist": "Checklist",
-      "section-consequences": "Consequencias",
+      "section-pains": "Dores",
+      "section-tried": "JaTentou",
       "section-modules": "Modulos",
-      "section-price": "Preco",
       "section-author": "Autor",
+      "section-price": "Preco",
       "section-faq": "FAQ",
       "section-final-cta": "CTAFinal",
     }

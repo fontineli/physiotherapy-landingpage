@@ -6,7 +6,7 @@
 ## Key files
 - `lib/config.ts` — WHATSAPP_URL, WHATSAPP_GUIDE_URL, WHATSAPP_BASE, HOTMART_URL, WHATSAPP_NUMBER (single source of truth)
 - `app/[locale]/page.tsx` — main landing page composition
-- `app/[locale]/guia/page.tsx` — e-book sales page (dark gold identity)
+- `app/[locale]/guia/page.tsx` — Hérnia Sem Dor program sales page (cream/navy/orange)
 - `app/globals.css` — CSS tokens (Prussian Blue primary + Gold accent, OKLch color space)
 - `styles/globals.css` — btn-glow-green, btn-glow-orange, btn-shine animations
 
@@ -18,10 +18,10 @@
 - Typography: `font-sans` = Inter, `font-serif` = Playfair Display
 
 ## /guia page
-- Brand colors: `#0c0c0f` (dark bg), `#111116` (alt bg), `#f5c842` (gold)
-- Components: `components/guia/buy-button.tsx`, `components/guia/sticky-cta.tsx`
-- Uses shadcn `Accordion` for FAQ, `StickyCta` (client) appears after 700px scroll
-- Price anchor: R$ 47 → R$ 19,90 · 7-day guarantee · Hotmart payment
+- Replaced 2026-12-02 by the "Hérnia Sem Dor" page (designer delivered static HTML, ported to Next)
+- Colors scoped in `components/guia/guia.css` (`.hsd`): cream `#f5f1e8`, navy `#0d1b2a`, orange `#c8431a`
+- Client bits: `vsl-video.tsx` (muted autoplay + tap to unmute), `buy-link.tsx` (Hotmart + buy_click). FAQ is native `<details name>`
+- Price: 12x R$ 5,59 or R$ 67 · lifetime access · 7-day guarantee · Hotmart (`HOTMART_URL`)
 
 ## Architecture notes
 - ServicesSection and SymptomsSection are async server components

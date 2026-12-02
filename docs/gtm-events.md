@@ -35,10 +35,12 @@ Código: `lib/analytics.ts` → `track(event, params)` faz `dataLayer.push({ eve
 | `section_view` | seção entra na tela (guia, /quiropraxia) | `section`, `page` (`guia` \| `quiropraxia`) | — / `SectionView` (custom) / `SectionView` |
 | `add_to_cart` | scroll 75% na guia (proxy alta intenção) | `content_name`, `content_type`, `value`, `currency` | — / `AddToCart` / `AddToCart` |
 | `view_content` | carga da página da guia | `content_name`, `content_category`, `content_type`, `value`, `currency` | — / `ViewContent` / `ViewContent` |
-| `checklist_lead` | 2+ sintomas marcados no checklist | `content_name`, `content_category`, `value`, `currency` | — / `Lead` / `SubmitForm` |
+| `vsl_unmute` | lead toca em "Toque para ouvir" no vídeo de vendas da `/guia` | `page` (`guia`) | só GA4 (quantos ativam o som do VSL) |
 | `buy_click` | clique comprar (Hotmart) | `content_name`, `value`, `currency` | `begin_checkout` / `InitiateCheckout` / `InitiateCheckout` |
 
-Valores monetários: `value: 19.90`, `currency: "BRL"`.
+Valores monetários (`/guia`, produto "Hérnia Sem Dor"): `value: 67`, `currency: "BRL"` — fonte única em `lib/guia.ts`.
+
+> `checklist_lead` foi removido em 2026-12 junto com o checklist de sintomas da `/guia` antiga. Se houver tag no GTM, pode desativar.
 
 ## Adicionar evento novo
 

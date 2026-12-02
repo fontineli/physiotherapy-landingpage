@@ -605,5 +605,280 @@
       "disclaimer": "Não substitui a avaliação individual nem a orientação de quem acompanha o seu caso.",
       "credit": "Guilherme Carvalho, fisioterapeuta especialista em coluna · @dr.guilhermecarvalho"
     }
+  },
+  "guia": {
+    "metadata": {
+      "title": "Hérnia Sem Dor – Programa em vídeo do fisioterapeuta Dr. Guilherme Carvalho",
+      "description": "Programa em vídeo para hérnia L4-L5, L5-S1 e dor no ciático. Aprenda a ler a sua dor e evoluir aos poucos, em casa."
+    },
+    "brand": "Hérnia Sem Dor",
+    "navCta": "Quero começar",
+    "hero": {
+      "eyebrow": "Programa para hérnia L4-L5, L5-S1 e ciático",
+      "title": "Dor no ciático que vai e volta? <hl>Comece pelo exercício certo para a fase da sua dor.</hl>",
+      "lead": "O Hérnia Sem Dor é um programa em vídeo do fisioterapeuta Dr. Guilherme Carvalho. Você aprende a ler a sua dor, aliviar as crises e evoluir aos poucos, em casa.",
+      "videoLabel": "Vídeo de apresentação do programa Hérnia Sem Dor, com o Dr. Guilherme Carvalho",
+      "play": "Toque para ouvir",
+      "playAria": "Assistir o vídeo com som"
+    },
+    "offer": {
+      "installments": "12x de",
+      "price": "R$ 5,59",
+      "cash": "ou R$ 67 à vista",
+      "lifetime": "<hl>Acesso vitalício.</hl> Pague uma vez e é seu para sempre.",
+      "cta": "Quero começar o programa",
+      "safe": "Garantia de 7 dias · Pagamento seguro pela Hotmart",
+      "coverAlt": "Capa do programa Hérnia Sem Dor: guia prático para aliviar a dor em casa, do Dr. Guilherme Carvalho.",
+      "author": "Dr. Guilherme Carvalho",
+      "crefito": "Fisioterapeuta · CREFITO-1 318268-F"
+    },
+    "ticker": [
+      "Garantia de 7 dias",
+      "Acesso imediato",
+      "8 módulos em vídeo",
+      "Sem precisar de equipamento",
+      "Pagamento seguro pela Hotmart",
+      "Pague uma vez, é seu para sempre"
+    ],
+    "testimonials": {
+      "eyebrow": "Quem já está praticando",
+      "title": "Quem já começou <hl>está contando.</hl>",
+      "lead": "Mensagens reais recebidas pelo Dr. Guilherme, com nome e foto ocultados.",
+      "items": [
+        {
+          "quote": "É outra vida.",
+          "alt": "Mensagem direta de uma pessoa que usa o guia: diz que vem ajudando bastante, que a dor agora se concentra no glúteo e que é outra vida.",
+          "source": "Mensagem recebida por direct"
+        },
+        {
+          "quote": "Estou melhorando.",
+          "alt": "Comentário: Dr. tenho seguido tudo direitinho, estou melhorando, obrigada.",
+          "source": "Comentário em vídeo"
+        },
+        {
+          "quote": "Gratidão.",
+          "alt": "Comentário: Dr, já comecei a realizar seus exercícios, deu uma alívio, gratidão.",
+          "source": "Comentário em vídeo"
+        }
+      ],
+      "disclaimer": "Relatos de pessoas que acompanham o Dr. Guilherme. Os resultados variam de pessoa para pessoa."
+    },
+    "pains": {
+      "eyebrow": "O que a dor tira de você",
+      "title": "A hérnia não dói só na lombar.",
+      "symptoms": [
+        "Dor ao acordar, que melhora só depois de um tempo",
+        "Formigamento ou dormência na perna ou no pé",
+        "Já tentou várias coisas e a dor sempre volta",
+        "Medo de se mexer e piorar a hérnia",
+        "Dificuldade para agachar, dormir ou ficar sentado",
+        "Cansaço de depender de remédio para aguentar o dia"
+      ],
+      "videoLabel": "Animação da dor descendo pelo nervo ciático",
+      "videoCaption": "Ilustração: como a dor pode descer pelo nervo ciático.",
+      "items": [
+        {
+          "title": "Você não consegue trabalhar em paz.",
+          "text": "Cada hora sentado é uma negociação com a dor. E você ainda tem medo do que vão pensar quando precisar parar."
+        },
+        {
+          "title": "Você deixou de viajar.",
+          "text": "Carro, avião, mala, cama diferente. Tudo virou risco, e o convite dos amigos ficou sem resposta."
+        },
+        {
+          "title": "Você não consegue brincar com os seus filhos.",
+          "text": "Pegar no colo, abaixar, correr atrás. Você vê a alegria deles e se segura para não se mexer demais."
+        },
+        {
+          "title": "Você dorme mal e acorda com medo.",
+          "text": "Medo de virar de lado, de levantar da cama, de que hoje seja mais um dia ruim."
+        },
+        {
+          "title": "Você virou o que a dor permite.",
+          "text": "Depende de remédio, cancela planos, pede ajuda para o que antes fazia sozinho."
+        }
+      ],
+      "closing": "Você não está exagerando. A sua dor é real, e existe um caminho para lidar com ela com mais segurança."
+    },
+    "tried": {
+      "eyebrow": "E o que você já tentou?",
+      "title": "Remédio e infiltração aliviam a dor. Mas quem ensina o seu corpo a lidar com ela?",
+      "items": [
+        {
+          "name": "Remédios",
+          "text": "Ajudam a controlar a dor e a inflamação. Quando o efeito passa, você continua sem saber o que fazer com a coluna no dia a dia."
+        },
+        {
+          "name": "Infiltração",
+          "text": "Pode dar alívio por um período. O hábito de se mover, sentar e levantar continua sendo seu, e é ele que a dor cobra de volta."
+        },
+        {
+          "name": "Parar tudo",
+          "text": "Ficar parado por medo costuma aumentar o medo de se mexer, e a coluna fica cada vez mais travada."
+        },
+        {
+          "name": "Vídeo aleatório",
+          "text": "O mesmo exercício pode ajudar em uma fase e irritar em outra. Sem saber em que fase você está, é tentativa e erro."
+        }
+      ],
+      "note": "O programa não substitui o seu médico nem o tratamento que ele indicou. Ele cobre a parte que sobra: o que você faz todos os dias para a sua coluna."
+    },
+    "modules": {
+      "eyebrow": "O programa",
+      "title": "8 módulos, na ordem em que você deve seguir.",
+      "items": [
+        {
+          "title": "Comece por aqui",
+          "text": "Como usar o programa e adaptá-lo à sua rotina.",
+          "tag": ""
+        },
+        {
+          "title": "Mapa da dor: entenda seu ciático",
+          "text": "Entenda em que fase está o seu ciático e aprenda a reavaliar.",
+          "tag": ""
+        },
+        {
+          "title": "Guia completo: Destrave Sua Hérnia de Disco e Ciático",
+          "text": "Material em PDF para baixar e consultar quando quiser.",
+          "tag": "Bônus"
+        },
+        {
+          "title": "Posições para crise",
+          "text": "O que fazer nos dias em que a dor aperta.",
+          "tag": ""
+        },
+        {
+          "title": "Exercícios de flexão",
+          "text": "Movimentos de curvar a coluna para frente, do mais leve até em pé.",
+          "tag": ""
+        },
+        {
+          "title": "Exercícios de extensão",
+          "text": "Movimentos de arquear a coluna para trás, do deitado até em pé.",
+          "tag": ""
+        },
+        {
+          "title": "Mobilização neural",
+          "text": "Para soltar o nervo ciático, no momento certo.",
+          "tag": ""
+        },
+        {
+          "title": "Exercícios de estabilização lombar",
+          "text": "Para proteger a coluna, quando você já estiver firme.",
+          "tag": "Avançado"
+        }
+      ],
+      "phoneAlt": "Área de membros do programa Hérnia Sem Dor no celular",
+      "phoneCaption": "A área de membros, no seu celular.",
+      "equipEyebrow": "Sem equipamento",
+      "exercises": [
+        "Exercício deitado, abraçando o joelho",
+        "Exercício deitado com os joelhos flexionados",
+        "Exercício deitado de lado no sofá"
+      ],
+      "equipCaption": "Feito em casa, no sofá ou na cama."
+    },
+    "warning": {
+      "label": "Atenção",
+      "text": "Se você tem perda de força na perna ou no pé, dormência na região íntima, dificuldade para urinar ou evacuar, ou dor intensa depois de queda ou acidente, procure atendimento médico imediato antes de começar. O programa é educativo e não substitui consulta nem diagnóstico."
+    },
+    "author": {
+      "eyebrow": "Quem criou o programa",
+      "name": "Dr. Guilherme Carvalho",
+      "photoAlt": "Dr. Guilherme Carvalho, fisioterapeuta",
+      "bio": "Fisioterapeuta, CREFITO-1 318268-F. Pós-graduado em osteopatia, quiropraxia e acupuntura. Atende pessoas com hérnia de disco e dor ciática e reuniu neste programa o que usa na prática.",
+      "stats": [
+        {
+          "value": "5.000+",
+          "label": "atendimentos realizados"
+        },
+        {
+          "value": "8",
+          "label": "módulos em vídeo no programa"
+        },
+        {
+          "value": "6+",
+          "label": "anos de experiência"
+        },
+        {
+          "value": "200+",
+          "label": "avaliações no Google"
+        }
+      ]
+    },
+    "checkout": {
+      "eyebrow": "Comece hoje",
+      "title": "Programa Hérnia Sem Dor",
+      "items": [
+        {
+          "strong": "",
+          "text": "8 módulos em vídeo, do básico ao avançado"
+        },
+        {
+          "strong": "Sem equipamento:",
+          "text": "faça em casa, no seu ritmo"
+        },
+        {
+          "strong": "",
+          "text": "Guia completo em PDF para baixar"
+        },
+        {
+          "strong": "Acesso vitalício:",
+          "text": "pague uma vez e é seu para sempre, no celular ou no computador"
+        },
+        {
+          "strong": "",
+          "text": "Garantia de 7 dias, com reembolso integral pela Hotmart"
+        }
+      ],
+      "cta": "Quero começar agora",
+      "note": "Pagamento seguro pela Hotmart. O acesso chega depois da confirmação do pagamento."
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "items": [
+        {
+          "q": "Tenho hérnia de disco diagnosticada. Posso fazer o programa?",
+          "a": "O programa foi pensado para quem tem hérnia em L4-L5 ou L5-S1 e dor no ciático. Ele começa ensinando a avaliar a sua dor e só depois indica os exercícios. Se você tem restrição médica a exercícios, converse com seu médico antes de começar."
+        },
+        {
+          "q": "Preciso de algum equipamento?",
+          "a": "Não. Você não precisa de nenhum equipamento: dá para fazer em casa, no seu ritmo. Assista à introdução antes de começar."
+        },
+        {
+          "q": "E se a minha dor piorar?",
+          "a": "Pare o exercício. Se a dor descer mais pela perna, ou se surgir formigamento ou perda de força, procure avaliação presencial. O programa ensina a reconhecer se o movimento está ajudando ou piorando."
+        },
+        {
+          "q": "O programa substitui fisioterapia ou o tratamento do meu médico?",
+          "a": "Não. É um guia de exercícios que pode complementar o seu acompanhamento, mas não substitui consulta, diagnóstico nem orientação médica."
+        },
+        {
+          "q": "Em quanto tempo vou sentir melhora?",
+          "a": "Cada corpo responde de um jeito, e isso depende da fase e da causa da sua dor. Por isso o programa ensina você a reavaliar a dor ao longo do caminho, em vez de prometer um prazo."
+        },
+        {
+          "q": "Como recebo o acesso?",
+          "a": "O pagamento é feito pela Hotmart. Depois da confirmação, o acesso chega por e-mail."
+        },
+        {
+          "q": "O acesso tem prazo?",
+          "a": "Não. O acesso é vitalício: você paga uma vez e o programa é seu para sempre, sem mensalidade nem renovação. O parcelamento é só a forma de pagar."
+        },
+        {
+          "q": "E se eu não gostar?",
+          "a": "Você tem 7 dias de garantia. É só pedir o reembolso pela Hotmart e receber o valor integral."
+        }
+      ]
+    },
+    "final": {
+      "title": "Na próxima vez que a dor apertar, você já sabe o que fazer.",
+      "cta": "Quero começar o programa",
+      "note": "12x de R$ 5,59 ou R$ 67 à vista · garantia de 7 dias"
+    },
+    "footer": {
+      "disclaimer": "Conteúdo educativo. Não substitui consulta, diagnóstico ou tratamento, e os resultados variam de pessoa para pessoa.",
+      "credit": "Dr. Guilherme Carvalho · Fisioterapeuta · CREFITO-1 318268-F · © 2026"
+    }
   }
 }
