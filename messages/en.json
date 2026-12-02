@@ -605,5 +605,280 @@
       "disclaimer": "It does not replace an individual assessment or the guidance of whoever is following your case.",
       "credit": "Guilherme Carvalho, spine physiotherapist · @dr.guilhermecarvalho"
     }
+  },
+  "guia": {
+    "metadata": {
+      "title": "Hérnia Sem Dor – Video program by physiotherapist Dr. Guilherme Carvalho",
+      "description": "Video program for L4-L5 and L5-S1 disc herniation and sciatica. Learn to read your pain and progress step by step, at home."
+    },
+    "brand": "Hérnia Sem Dor",
+    "navCta": "Get started",
+    "hero": {
+      "eyebrow": "Program for L4-L5, L5-S1 herniation and sciatica",
+      "title": "Sciatica that comes and goes? <hl>Start with the right exercise for your pain's phase.</hl>",
+      "lead": "Hérnia Sem Dor is a video program by physiotherapist Dr. Guilherme Carvalho. You learn to read your pain, ease flare-ups and progress step by step, at home.",
+      "videoLabel": "Introduction video of the Hérnia Sem Dor program, with Dr. Guilherme Carvalho",
+      "play": "Tap to listen",
+      "playAria": "Watch the video with sound"
+    },
+    "offer": {
+      "installments": "12x of",
+      "price": "R$ 5.59",
+      "cash": "or R$ 67 upfront",
+      "lifetime": "<hl>Lifetime access.</hl> Pay once and it's yours forever.",
+      "cta": "Start the program",
+      "safe": "7-day guarantee · Secure payment via Hotmart",
+      "coverAlt": "Cover of the Hérnia Sem Dor program: a practical guide to relieve pain at home, by Dr. Guilherme Carvalho.",
+      "author": "Dr. Guilherme Carvalho",
+      "crefito": "Physiotherapist · CREFITO-1 318268-F"
+    },
+    "ticker": [
+      "7-day guarantee",
+      "Instant access",
+      "8 video modules",
+      "No equipment needed",
+      "Secure payment via Hotmart",
+      "Pay once, yours forever"
+    ],
+    "testimonials": {
+      "eyebrow": "People already practicing",
+      "title": "Those who started <hl>are sharing.</hl>",
+      "lead": "Real messages received by Dr. Guilherme, with names and photos hidden. Messages in Portuguese.",
+      "items": [
+        {
+          "quote": "It's a whole new life.",
+          "alt": "Direct message from someone using the guide: says it has been helping a lot, that the pain is now concentrated in the glute, and that it's a whole new life.",
+          "source": "Message received via DM"
+        },
+        {
+          "quote": "I'm getting better.",
+          "alt": "Comment: Doctor, I've been following everything carefully, I'm getting better, thank you.",
+          "source": "Video comment"
+        },
+        {
+          "quote": "Grateful.",
+          "alt": "Comment: Doctor, I've started doing your exercises, it brought some relief, grateful.",
+          "source": "Video comment"
+        }
+      ],
+      "disclaimer": "Reports from people who follow Dr. Guilherme. Results vary from person to person."
+    },
+    "pains": {
+      "eyebrow": "What the pain takes from you",
+      "title": "A herniated disc doesn't just hurt your lower back.",
+      "symptoms": [
+        "Pain when you wake up that only eases after a while",
+        "Tingling or numbness in the leg or foot",
+        "You've tried many things and the pain always comes back",
+        "Fear of moving and making the herniation worse",
+        "Trouble squatting, sleeping or sitting",
+        "Tired of relying on medication to get through the day"
+      ],
+      "videoLabel": "Animation of pain travelling down the sciatic nerve",
+      "videoCaption": "Illustration: how pain can travel down the sciatic nerve.",
+      "items": [
+        {
+          "title": "You can't work in peace.",
+          "text": "Every hour sitting is a negotiation with pain. And you worry about what people will think when you need to stop."
+        },
+        {
+          "title": "You stopped travelling.",
+          "text": "Car, plane, luggage, a different bed. Everything became a risk, and your friends' invitations went unanswered."
+        },
+        {
+          "title": "You can't play with your kids.",
+          "text": "Picking them up, bending down, running after them. You see their joy and hold yourself back from moving too much."
+        },
+        {
+          "title": "You sleep badly and wake up afraid.",
+          "text": "Afraid to turn over, to get out of bed, that today will be another bad day."
+        },
+        {
+          "title": "You became what the pain allows.",
+          "text": "Relying on medication, cancelling plans, asking for help with things you used to do alone."
+        }
+      ],
+      "closing": "You're not exaggerating. Your pain is real, and there's a way to deal with it more safely."
+    },
+    "tried": {
+      "eyebrow": "And what have you already tried?",
+      "title": "Medication and injections ease the pain. But who teaches your body to handle it?",
+      "items": [
+        {
+          "name": "Medication",
+          "text": "Helps control pain and inflammation. When it wears off, you still don't know what to do with your spine day to day."
+        },
+        {
+          "name": "Injections",
+          "text": "Can bring relief for a while. The habit of moving, sitting and standing is still yours, and that's what the pain comes back for."
+        },
+        {
+          "name": "Stopping everything",
+          "text": "Staying still out of fear tends to increase the fear of moving, and the spine gets stiffer and stiffer."
+        },
+        {
+          "name": "Random videos",
+          "text": "The same exercise can help in one phase and irritate in another. Without knowing your phase, it's trial and error."
+        }
+      ],
+      "note": "The program doesn't replace your doctor or the treatment they prescribed. It covers what's left: what you do every day for your spine."
+    },
+    "modules": {
+      "eyebrow": "The program",
+      "title": "8 modules, in the order you should follow them.",
+      "items": [
+        {
+          "title": "Start here",
+          "text": "How to use the program and fit it into your routine.",
+          "tag": ""
+        },
+        {
+          "title": "Pain map: understand your sciatica",
+          "text": "Find out which phase your sciatica is in and learn to reassess it.",
+          "tag": ""
+        },
+        {
+          "title": "Complete guide: Unlock Your Herniated Disc and Sciatica",
+          "text": "PDF material to download and check whenever you want.",
+          "tag": "Bonus"
+        },
+        {
+          "title": "Positions for flare-ups",
+          "text": "What to do on the days the pain gets worse.",
+          "tag": ""
+        },
+        {
+          "title": "Flexion exercises",
+          "text": "Movements that bend the spine forward, from the gentlest up to standing.",
+          "tag": ""
+        },
+        {
+          "title": "Extension exercises",
+          "text": "Movements that arch the spine backward, from lying down up to standing.",
+          "tag": ""
+        },
+        {
+          "title": "Neural mobilization",
+          "text": "To free up the sciatic nerve, at the right time.",
+          "tag": ""
+        },
+        {
+          "title": "Lumbar stabilization exercises",
+          "text": "To protect your spine, once you're steady.",
+          "tag": "Advanced"
+        }
+      ],
+      "phoneAlt": "Hérnia Sem Dor members area on a phone",
+      "phoneCaption": "The members area, on your phone.",
+      "equipEyebrow": "No equipment",
+      "exercises": [
+        "Exercise lying down, hugging the knee",
+        "Exercise lying down with knees bent",
+        "Exercise lying on your side on the couch"
+      ],
+      "equipCaption": "Done at home, on the couch or in bed."
+    },
+    "warning": {
+      "label": "Warning",
+      "text": "If you have loss of strength in the leg or foot, numbness in the groin area, difficulty urinating or passing stool, or severe pain after a fall or accident, seek medical care immediately before starting. The program is educational and doesn't replace a consultation or diagnosis."
+    },
+    "author": {
+      "eyebrow": "Who created the program",
+      "name": "Dr. Guilherme Carvalho",
+      "photoAlt": "Dr. Guilherme Carvalho, physiotherapist",
+      "bio": "Physiotherapist, CREFITO-1 318268-F. Postgraduate in osteopathy, chiropractic and acupuncture. Treats people with herniated discs and sciatica and put what he uses in practice into this program.",
+      "stats": [
+        {
+          "value": "5,000+",
+          "label": "sessions delivered"
+        },
+        {
+          "value": "8",
+          "label": "video modules in the program"
+        },
+        {
+          "value": "6+",
+          "label": "years of experience"
+        },
+        {
+          "value": "200+",
+          "label": "Google reviews"
+        }
+      ]
+    },
+    "checkout": {
+      "eyebrow": "Start today",
+      "title": "Hérnia Sem Dor Program",
+      "items": [
+        {
+          "strong": "",
+          "text": "8 video modules, from basic to advanced"
+        },
+        {
+          "strong": "No equipment:",
+          "text": "do it at home, at your own pace"
+        },
+        {
+          "strong": "",
+          "text": "Complete PDF guide to download"
+        },
+        {
+          "strong": "Lifetime access:",
+          "text": "pay once and it's yours forever, on your phone or computer"
+        },
+        {
+          "strong": "",
+          "text": "7-day guarantee, with a full refund via Hotmart"
+        }
+      ],
+      "cta": "Start now",
+      "note": "Secure payment via Hotmart. Access arrives after payment is confirmed."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "I have a diagnosed herniated disc. Can I do the program?",
+          "a": "The program was designed for people with L4-L5 or L5-S1 herniation and sciatica. It starts by teaching you to assess your pain and only then recommends exercises. If you have a medical restriction on exercise, talk to your doctor before starting."
+        },
+        {
+          "q": "Do I need any equipment?",
+          "a": "No. You don't need any equipment: you can do it at home, at your own pace. Watch the introduction before starting."
+        },
+        {
+          "q": "What if my pain gets worse?",
+          "a": "Stop the exercise. If the pain travels further down your leg, or if tingling or loss of strength appears, get an in-person assessment. The program teaches you to recognize whether a movement is helping or making things worse."
+        },
+        {
+          "q": "Does the program replace physiotherapy or my doctor's treatment?",
+          "a": "No. It's an exercise guide that can complement your care, but it doesn't replace a consultation, diagnosis or medical advice."
+        },
+        {
+          "q": "How soon will I feel better?",
+          "a": "Every body responds differently, depending on the phase and cause of your pain. That's why the program teaches you to reassess your pain along the way instead of promising a timeline."
+        },
+        {
+          "q": "How do I get access?",
+          "a": "Payment is made through Hotmart. Once confirmed, access arrives by email."
+        },
+        {
+          "q": "Does access expire?",
+          "a": "No. Access is lifetime: you pay once and the program is yours forever, with no monthly fee or renewal. Installments are just a way to pay."
+        },
+        {
+          "q": "What if I don't like it?",
+          "a": "You have a 7-day guarantee. Just request a refund through Hotmart and get the full amount back."
+        }
+      ]
+    },
+    "final": {
+      "title": "Next time the pain gets worse, you'll know what to do.",
+      "cta": "Start the program",
+      "note": "12x of R$ 5.59 or R$ 67 upfront · 7-day guarantee"
+    },
+    "footer": {
+      "disclaimer": "Educational content. It doesn't replace a consultation, diagnosis or treatment, and results vary from person to person.",
+      "credit": "Dr. Guilherme Carvalho · Physiotherapist · CREFITO-1 318268-F · © 2026"
+    }
   }
 }

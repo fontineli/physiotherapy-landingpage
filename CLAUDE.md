@@ -32,7 +32,7 @@ app/
   [locale]/
     layout.tsx        # fonts, metadata, JSON-LD, GTM, providers (i18n + theme)
     page.tsx          # composição da landing principal (ordem das seções)
-    guia/page.tsx     # página de venda do e-book (identidade dark + gold)
+    guia/page.tsx     # página de venda do programa Hérnia Sem Dor (creme + navy + laranja)
     quiropraxia/page.tsx # landing de quiropraxia (metadata + JSON-LD próprios)
   api/reviews/route.ts # Google Places reviews (server)
   globals.css         # tokens de cor CSS (OKLch), --primary, --accent, fonts
@@ -63,7 +63,8 @@ messages/
   no JSX. Importa de lá.
 - **Cores** via tokens CSS de `app/globals.css` (`--primary` = Prussian Blue,
   `--accent` = Gold). Usa classes Tailwind (`bg-primary`, `text-accent`), não hex
-  solto. Exceção: a página `/guia` tem paleta própria (dark `#0c0c0f`, gold `#f5c842`).
+  solto. Exceção: a página `/guia` tem paleta própria escopada em `components/guia/guia.css`
+  (creme `#f5f1e8`, navy `#0d1b2a`, laranja `#c8431a`).
 - **Tipografia**: `font-sans` = Inter, `font-serif` = Playfair Display.
 - **Componentes de seção**: 1 arquivo por seção em `components/`, montados em ordem
   em `app/[locale]/page.tsx`.
@@ -97,9 +98,9 @@ messages/
 `lib/analytics.ts`. Depois o gestor cria trigger+tag no GTM (sem deploy). Documenta
 no `docs/gtm-events.md`.
 
-**Conteúdo da `/guia`** (depoimentos, FAQ, módulos, preço) → tudo inline em
-`app/[locale]/guia/page.tsx` como `const` no topo do arquivo. (Era CMS-driven via
-Sanity; removido — ninguém editava o `/studio`.)
+**Conteúdo da `/guia`** (depoimentos, FAQ, módulos, preço) → namespace `guia` em
+`messages/pt.json` + `en.json`. Imagens e vídeos em `public/guia/`. Nome e valor do
+produto pros eventos de analytics em `lib/guia.ts`.
 
 ## Analytics — importante
 

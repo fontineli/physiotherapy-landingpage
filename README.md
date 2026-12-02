@@ -6,7 +6,7 @@ Site do Dr. Guilherme Carvalho, fisioterapeuta em Natal/RN.
 |------|-------|
 | `/` | Landing principal (fisioterapia, triagem via WhatsApp) |
 | `/quiropraxia` | Landing de quiropraxia (vídeo institucional, foco presencial) |
-| `/guia` | Página de venda do e-book (Hotmart) |
+| `/guia` | Página de venda do programa Hérnia Sem Dor (Hotmart) |
 | `/studio` | Sanity Studio embarcado (CMS) |
 
 ## Stack
