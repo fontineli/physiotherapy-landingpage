@@ -84,6 +84,10 @@ messages/
    lógica pura em `lib/<rota>.ts`
 3. chaves em `messages/pt.json` + `en.json` (namespace `<rota>`)
 4. nada de rewrite em `next.config.mjs` nem exceção no `proxy.ts`
+5. rota entra em `app/sitemap.ts`
+
+**Quem não é dev** (ex.: Dr. Guilherme, pelo fork) → `/contribuir` pra ajuste
+(texto, foto, preço) e `/nova-feature` pra página, seção ou ferramenta nova.
 
 **Adicionar seção nova** →
 1. cria `components/nova-section.tsx` (server component, lê translations)
