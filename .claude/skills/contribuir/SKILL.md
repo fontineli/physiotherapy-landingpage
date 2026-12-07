@@ -20,6 +20,8 @@ Repo oficial: `fontineli/physiotherapy-landingpage`. Branch principal: `main`.
   ("fork = sua cópia do site no GitHub").
 - Siga o `CLAUDE.md` do projeto pra editar (texto em `messages/pt.json` **e**
   `en.json`, links só em `lib/config.ts`, cores por token).
+- Página nova, seção nova, ferramenta interativa ou HTML do designer? Use a
+  `/nova-feature`, que diz o que construir e volta pra cá na hora do PR.
 - Uma mudança por PR. Se a pessoa pedir várias coisas sem relação, ofereça PRs
   separados.
 
