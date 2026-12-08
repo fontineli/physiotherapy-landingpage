@@ -10,7 +10,7 @@ Código: `lib/analytics.ts` → `track(event, params)` faz `dataLayer.push({ eve
 
 1. **Tags base** (disparar em "All Pages"):
    - GA4 Configuration (`G-RV3BGXF7V7`)
-   - Meta Pixel base (`920157670230083`) + PageView
+   - Meta Pixel base (`1326145596343470`) + PageView
    - TikTok Pixel base (se for usar) + page
 
 2. **Triggers de Custom Event** — um por evento abaixo (Trigger type: *Custom Event*, Event name = nome exato).
